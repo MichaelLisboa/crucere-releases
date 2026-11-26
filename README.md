@@ -9,7 +9,7 @@
     <img src="https://img.shields.io/badge/stage-alpha-5b6470" alt="Alpha">
   </p>
   <p>
-    <a href="https://github.com/MichaelLisboa/crucere-releases/releases/download/v0.5.24/Crucere-0.5.24-windows.exe"><img src="assets/windows.svg" alt="Download for Windows" width="113"></a>
+    <a href="https://github.com/MichaelLisboa/crucere-releases/releases/download/v0.5.25/Crucere-0.5.25-windows.exe"><img src="assets/windows.svg" alt="Download for Windows" width="113"></a>
     <a href="https://github.com/MichaelLisboa/crucere-releases/releases/download/v0.5.25/Crucere-0.5.25-mac.pkg"><img src="assets/mac.svg" alt="Download for Mac" width="80"></a>
     <a href="https://github.com/MichaelLisboa/crucere-releases/releases/download/v0.5.19/Crucere-0.5.19-android.apk"><img src="assets/android.svg" alt="Download for Android" width="107"></a>
   </p>
@@ -53,11 +53,11 @@ Each one shows the answer, who argued what, and the sources it came from. There 
 
 | | Download | Runs on | Size |
 | --- | --- | --- | --- |
-| **Windows** | [Crucere-0.5.24-windows.exe](https://github.com/MichaelLisboa/crucere-releases/releases/download/v0.5.24/Crucere-0.5.24-windows.exe) | Windows 10 or 11, 64-bit | 176 MB |
+| **Windows** | [Crucere-0.5.25-windows.exe](https://github.com/MichaelLisboa/crucere-releases/releases/download/v0.5.25/Crucere-0.5.25-windows.exe) | Windows 10 or 11, 64-bit | 176 MB |
 | **Mac** | [Crucere-0.5.25-mac.pkg](https://github.com/MichaelLisboa/crucere-releases/releases/download/v0.5.25/Crucere-0.5.25-mac.pkg) | Apple silicon, macOS 15 or later | 176 MB |
 | **Android** | [Crucere-0.5.19-android.apk](https://github.com/MichaelLisboa/crucere-releases/releases/download/v0.5.19/Crucere-0.5.19-android.apk) | Android 12 or later | 133 MB |
 
-Mac is on version 0.5.25 and Windows on 0.5.24. Android is still on 0.5.19, and catching up. It's an alpha. Things will break.
+Windows and Mac are on version 0.5.25. Android is still on 0.5.19, and catching up. It's an alpha. Things will break.
 
 ## The installers went on a diet
 
@@ -71,12 +71,12 @@ Already have Ollama? Crucere leaves yours alone.
 
 Android doesn't use Ollama at all. It runs its own model, Google's Gemma, built to run directly on a phone.
 
-## Your computer will complain
+## Installing it
 
-The Windows and Android installers aren't signed yet, so those devices will ask if you're sure. You're sure.
+The Windows and Mac installers are signed. Android isn't yet, so your phone will ask if you're sure. You're sure.
 
-- **Windows.** Run the file. If you see "Windows protected your PC", choose **More info**, then **Run anyway**.
-- **Mac.** Open the installer and it installs. From 0.5.25 it's signed and notarised by Apple, so there are no more trips to Privacy & Security.
+- **Windows.** Run the file. It's signed by MAL from 0.5.25, but Windows is slow to trust a new name. If you still see "Windows protected your PC", choose **More info**, then **Run anyway**.
+- **Mac.** Open the installer and it installs. It's signed and notarised by Apple, so there are no trips to Privacy & Security.
 - **Android.** Open the file, and let your browser or file manager install apps when it asks.
 
 ## One more download
