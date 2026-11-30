@@ -9,8 +9,8 @@
     <img src="https://img.shields.io/badge/stage-alpha-5b6470" alt="Alpha">
   </p>
   <p>
-    <a href="https://github.com/MichaelLisboa/crucere-releases/releases/download/v0.5.28/Crucere-0.5.28-windows.exe"><img src="assets/windows.svg" alt="Download for Windows" width="113"></a>
-    <a href="https://github.com/MichaelLisboa/crucere-releases/releases/download/v0.5.28/Crucere-0.5.28-mac.dmg"><img src="assets/mac.svg" alt="Download for Mac" width="80"></a>
+    <a href="https://github.com/MichaelLisboa/crucere-releases/releases/download/v0.5.29/Crucere-0.5.29-windows.exe"><img src="assets/windows.svg" alt="Download for Windows" width="113"></a>
+    <a href="https://github.com/MichaelLisboa/crucere-releases/releases/download/v0.5.29/Crucere-0.5.29-mac.dmg"><img src="assets/mac.svg" alt="Download for Mac" width="80"></a>
     <a href="https://github.com/MichaelLisboa/crucere-releases/releases/download/v0.5.19/Crucere-0.5.19-android.apk"><img src="assets/android.svg" alt="Download for Android" width="107"></a>
   </p>
 </div>
@@ -53,11 +53,11 @@ Each one shows the answer, who argued what, and the sources it came from. There 
 
 | | Download | Runs on | Size |
 | --- | --- | --- | --- |
-| **Windows** | [Crucere-0.5.28-windows.exe](https://github.com/MichaelLisboa/crucere-releases/releases/download/v0.5.28/Crucere-0.5.28-windows.exe) | Windows 10 or 11, 64-bit | 176 MB |
-| **Mac** | [Crucere-0.5.28-mac.dmg](https://github.com/MichaelLisboa/crucere-releases/releases/download/v0.5.28/Crucere-0.5.28-mac.dmg) | Apple silicon, macOS 15 or later | 147 MB |
+| **Windows** | [Crucere-0.5.29-windows.exe](https://github.com/MichaelLisboa/crucere-releases/releases/download/v0.5.29/Crucere-0.5.29-windows.exe) | Windows 10 or 11, 64-bit | 176 MB |
+| **Mac** | [Crucere-0.5.29-mac.dmg](https://github.com/MichaelLisboa/crucere-releases/releases/download/v0.5.29/Crucere-0.5.29-mac.dmg) | Apple silicon, macOS 15 or later | 147 MB |
 | **Android** | [Crucere-0.5.19-android.apk](https://github.com/MichaelLisboa/crucere-releases/releases/download/v0.5.19/Crucere-0.5.19-android.apk) | Android 12 or later | 133 MB |
 
-Windows and Mac are on version 0.5.28. Android is still on 0.5.19, and catching up. It's an alpha. Things will break.
+Windows and Mac are on version 0.5.29. Android is still on 0.5.19, and catching up. It's an alpha. Things will break.
 
 ## The installers went on a diet
 
