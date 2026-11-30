@@ -87,11 +87,11 @@ Go make a coffee. After that, it works without an internet connection.
 
 ## It updates itself
 
-On Windows from 0.5.20, on Mac from 0.5.23. When there's a new version, a button shows up beside the version number. One click, and Crucere comes back on the new one.
+On Windows, from 0.5.20, a button shows up beside the version number when there's a new version. One click, and Crucere comes back on the new one.
 
 From 0.5.28, the Mac looks for you. Once a day it checks, shows you what changed, installs it and opens again. Or choose **Check for Updates…** in the Crucere menu.
 
-On anything older, install the new one yourself. After that, updates arrive in the app.
+On anything older, or on a Mac before 0.5.28, install the new one yourself. After that, updates arrive in the app.
 
 Android doesn't do this yet. For that, you download the new installer.
 
