@@ -9,8 +9,8 @@
     <img src="https://img.shields.io/badge/stage-alpha-5b6470" alt="Alpha">
   </p>
   <p>
-    <a href="https://github.com/MichaelLisboa/crucere-releases/releases/download/v0.5.25/Crucere-0.5.25-windows.exe"><img src="assets/windows.svg" alt="Download for Windows" width="113"></a>
-    <a href="https://github.com/MichaelLisboa/crucere-releases/releases/download/v0.5.25/Crucere-0.5.25-mac.pkg"><img src="assets/mac.svg" alt="Download for Mac" width="80"></a>
+    <a href="https://github.com/MichaelLisboa/crucere-releases/releases/download/v0.5.28/Crucere-0.5.28-windows.exe"><img src="assets/windows.svg" alt="Download for Windows" width="113"></a>
+    <a href="https://github.com/MichaelLisboa/crucere-releases/releases/download/v0.5.28/Crucere-0.5.28-mac.dmg"><img src="assets/mac.svg" alt="Download for Mac" width="80"></a>
     <a href="https://github.com/MichaelLisboa/crucere-releases/releases/download/v0.5.19/Crucere-0.5.19-android.apk"><img src="assets/android.svg" alt="Download for Android" width="107"></a>
   </p>
 </div>
@@ -53,15 +53,15 @@ Each one shows the answer, who argued what, and the sources it came from. There 
 
 | | Download | Runs on | Size |
 | --- | --- | --- | --- |
-| **Windows** | [Crucere-0.5.25-windows.exe](https://github.com/MichaelLisboa/crucere-releases/releases/download/v0.5.25/Crucere-0.5.25-windows.exe) | Windows 10 or 11, 64-bit | 176 MB |
-| **Mac** | [Crucere-0.5.25-mac.pkg](https://github.com/MichaelLisboa/crucere-releases/releases/download/v0.5.25/Crucere-0.5.25-mac.pkg) | Apple silicon, macOS 15 or later | 176 MB |
+| **Windows** | [Crucere-0.5.28-windows.exe](https://github.com/MichaelLisboa/crucere-releases/releases/download/v0.5.28/Crucere-0.5.28-windows.exe) | Windows 10 or 11, 64-bit | 176 MB |
+| **Mac** | [Crucere-0.5.28-mac.dmg](https://github.com/MichaelLisboa/crucere-releases/releases/download/v0.5.28/Crucere-0.5.28-mac.dmg) | Apple silicon, macOS 15 or later | 147 MB |
 | **Android** | [Crucere-0.5.19-android.apk](https://github.com/MichaelLisboa/crucere-releases/releases/download/v0.5.19/Crucere-0.5.19-android.apk) | Android 12 or later | 133 MB |
 
-Windows and Mac are on version 0.5.25. Android is still on 0.5.19, and catching up. It's an alpha. Things will break.
+Windows and Mac are on version 0.5.28. Android is still on 0.5.19, and catching up. It's an alpha. Things will break.
 
 ## The installers went on a diet
 
-Windows was 1.7 GB. Mac was 382 MB. Now they're both 176 MB.
+Windows was 1.7 GB. Mac was 382 MB. Now Windows is 176 MB and the Mac 147 MB.
 
 Crucere needs something to run the AI models. On Windows and Mac that something is [Ollama](https://ollama.com), a free program, and the installers used to bring it along whether you needed it or not.
 
@@ -73,10 +73,10 @@ Android doesn't use Ollama at all. It runs its own model, Google's Gemma, built 
 
 ## Installing it
 
-The Windows and Mac installers are signed. Android isn't yet, so your phone will ask if you're sure. You're sure.
+The Windows installer and the Mac disk image are signed. Android isn't yet, so your phone will ask if you're sure. You're sure.
 
 - **Windows.** Run the file. It's signed by MAL from 0.5.25, but Windows is slow to trust a new name. If you still see "Windows protected your PC", choose **More info**, then **Run anyway**.
-- **Mac.** Open the installer and it installs. It's signed and notarised by Apple, so there are no trips to Privacy & Security.
+- **Mac.** Open the disk image and drag Crucere into Applications. No installer, no password. It's signed and notarised by Apple, so there are no trips to Privacy & Security.
 - **Android.** Open the file, and let your browser or file manager install apps when it asks.
 
 ## One more download
@@ -88,6 +88,8 @@ Go make a coffee. After that, it works without an internet connection.
 ## It updates itself
 
 On Windows from 0.5.20, on Mac from 0.5.23. When there's a new version, a button shows up beside the version number. One click, and Crucere comes back on the new one.
+
+From 0.5.28, the Mac looks for you. Once a day it checks, shows you what changed, installs it and opens again. Or choose **Check for Updates…** in the Crucere menu.
 
 On anything older, install the new one yourself. After that, updates arrive in the app.
 
